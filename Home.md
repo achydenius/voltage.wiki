@@ -4,7 +4,7 @@
 - [ ] Scene graph
 - [ ] Back-face culling
 - [ ] Object view frustum culling
-- [ ] OBJ (or some other format) importer
+- [ ] OBJ (or some other format) importer
 - [ ] Use iterators for looping (e.g. for `Array` and `Buffer` classes)
 - [ ] Dashed lines
 - [ ] Constant frame rate
