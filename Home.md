@@ -1,7 +1,7 @@
 # TODO
 
 - [ ] Oscilloscope Z-axis support with a second Teensy
-- [ ] Near plane clipping
+- [x] Near plane clipping
 - [ ] Scene graph
 - [ ] Back-face culling
 - [ ] Object view frustum culling
