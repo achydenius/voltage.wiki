@@ -3,6 +3,7 @@
 ## Features
 
 - [x] Near plane clipping
+- [ ] Arc camera
 - [ ] Scene graph
 - [ ] Object view frustum culling
 - [ ] Oscilloscope Z-axis support with a second Teensy
