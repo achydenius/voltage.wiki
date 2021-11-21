@@ -9,6 +9,7 @@
 - [ ] Oscilloscope Z-axis support with a second Teensy
 - [ ] Back-face culling
 - [ ] OBJ (or some other format) importer
+- [ ] API documentation (Doxygen?)
 - [ ] Dashed lines
 - [ ] Constant frame rate
 - [ ] Glitch/distortion effect (e.g. horizontal noise). Some kind of plugin system?
