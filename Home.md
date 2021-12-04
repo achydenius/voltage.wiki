@@ -3,6 +3,7 @@
 ## Features
 
 - [x] Near plane clipping
+- [ ] Add support for Arduino Portenta H7
 - [ ] Arc camera
 - [ ] Scene graph
 - [ ] Object view frustum culling
