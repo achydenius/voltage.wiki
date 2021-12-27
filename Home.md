@@ -3,12 +3,12 @@
 ## Features
 
 - [x] Near plane clipping
+- [ ] Back-face culling
 - [ ] Add support for Arduino Portenta H7
 - [ ] Arc camera
 - [ ] Scene graph
 - [ ] Object view frustum culling
 - [ ] Oscilloscope Z-axis support with a second Teensy
-- [ ] Back-face culling
 - [ ] OBJ (or some other format) importer
 - [ ] API documentation (Doxygen?)
 - [ ] Dashed lines
