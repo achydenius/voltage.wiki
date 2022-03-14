@@ -4,11 +4,12 @@
 
 - [x] Near plane clipping
 - [x] Back-face culling
+- [ ] Oscilloscope Z-axis support with ~a second Teensy~ an external DAC
+- [ ] Distance/direction-based shading mode
+- [ ] Object view frustum culling
 - [ ] Add support for Arduino Portenta H7
 - [ ] Arc camera
 - [ ] Scene graph
-- [ ] Object view frustum culling
-- [ ] Oscilloscope Z-axis support with a second Teensy
 - [ ] OBJ (or some other format) importer
 - [ ] API documentation (Doxygen?)
 - [ ] Dashed lines
