@@ -8,6 +8,7 @@
 - [ ] Distance/direction-based shading mode
 - [ ] Far plane clipping
 - [ ] Object view frustum culling
+- [ ] Occlusion clipping: sort objects from front to back, generate silhouette edges, clip lines to the existing silhouette edges
 - [ ] Add support for Arduino Portenta H7
 - [ ] Arc camera
 - [ ] Scene graph
@@ -16,7 +17,6 @@
 - [ ] Dashed lines
 - [ ] Constant frame rate
 - [ ] Glitch/distortion effect (e.g. horizontal noise). Some kind of plugin system?
-- [ ] Occlusion clipping: sort objects from front to back, generate silhouette edges, clip lines to the existing silhouette edges
 
 ## Cleanup, etc.
 
