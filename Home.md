@@ -6,6 +6,7 @@
 - [x] Back-face culling
 - [ ] Oscilloscope Z-axis support with ~a second Teensy~ an external DAC
 - [ ] Distance/direction-based shading mode
+- [ ] Far plane clipping
 - [ ] Object view frustum culling
 - [ ] Add support for Arduino Portenta H7
 - [ ] Arc camera
