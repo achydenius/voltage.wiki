@@ -7,6 +7,7 @@
 - [x] Oscilloscope Z-axis support with ~a second Teensy~ an external DAC
 - [ ] Far plane clipping
 - [ ] Distance/direction-based shading mode
+- [ ] Render every 2nd/4th pixel?
 - [ ] Varying resolution for individual lines
 - [ ] Line resolution per distance/brightness of the line
 - [ ] Object view frustum culling
