@@ -5,7 +5,7 @@
 - [x] Near plane clipping
 - [x] Back-face culling
 - [x] Oscilloscope Z-axis support with ~a second Teensy~ an external DAC
-- [ ] Far plane clipping
+- [x] Far plane clipping
 - [ ] Distance/direction-based shading mode
 - [ ] Render every 2nd/4th pixel?
 - [ ] Varying resolution for individual lines
