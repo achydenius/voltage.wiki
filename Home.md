@@ -10,6 +10,7 @@
 - [ ] Render every 2nd/4th pixel?
 - [ ] Varying resolution for individual lines
 - [ ] Line resolution per distance/brightness of the line
+- [ ] Simple dynamic lighting
 - [ ] Object view frustum culling
 - [ ] Occlusion clipping: sort objects from front to back, generate silhouette edges, clip lines to the existing silhouette edges
 - [ ] Arc camera
